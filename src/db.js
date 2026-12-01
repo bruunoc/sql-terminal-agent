@@ -1,6 +1,6 @@
 import { DatabaseSync } from 'node:sqlite';
 
-export function createDb(path = ':memory') {
+export function createDb(path = ':memory:') {
     const db = new DatabaseSync(path);
 
     db.exec(`
@@ -9,6 +9,7 @@ export function createDb(path = ':memory') {
                 username TEXT NOT NULL,
                 first_name TEXT NOT NULL,
                 last_name TEXT NOT NULL,
+                email TEXT NOT NULL,
                 location TEXT NOT NULL,
                 job_area TEXT NOT NULL,
                 company TEXT NOT NULL,
@@ -20,5 +21,3 @@ export function createDb(path = ':memory') {
 `);
     return db;
 }
-
-const db = createDb('access_log.db');
