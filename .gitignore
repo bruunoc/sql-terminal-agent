@@ -1,3 +1,6 @@
 node_modules
 access_log.db
 access.log
+*.env
+*.env.*
+!.env.example
