@@ -8,7 +8,8 @@
         "ingest": "node src/ingest.js",
         "env:setup": "copy .env.example .env.local",
         "start": "node --env-file=.env.local ./src/index.js",
-        "dev": "node --env-file=.env.local --watch ./src/index.js"
+        "dev": "node --env-file=.env.local --watch ./src/index.js",
+        "test": "node --test --experimental-test-module-mocks ./src/*.spec.js"
     },
     "keywords": [],
     "author": "",
