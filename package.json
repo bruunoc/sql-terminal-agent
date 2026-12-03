@@ -6,7 +6,9 @@
     "scripts": {
         "seed": "node src/seed.js",
         "ingest": "node src/ingest.js",
-        "env:setup": "copy .env.example .env.local"
+        "env:setup": "copy .env.example .env.local",
+        "start": "node --env-file=.env.local ./src/index.js",
+        "dev": "node --env-file=.env.local --watch ./src/index.js"
     },
     "keywords": [],
     "author": "",
