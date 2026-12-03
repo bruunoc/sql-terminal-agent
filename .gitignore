@@ -4,3 +4,4 @@ access.log
 *.env
 *.env.*
 !.env.example
+access_log.db-journal
